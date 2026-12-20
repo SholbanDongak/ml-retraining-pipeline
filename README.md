@@ -57,3 +57,5 @@
     ├── models/              # best_model.pkl
     ├── .env                 # конфигурация
     └── requirements.txt
+## Презентация
+https://drive.google.com/file/d/18VZpQJvkNc-iGqU-8GPKJ6P8M6S1kNhR/view?usp=sharing
