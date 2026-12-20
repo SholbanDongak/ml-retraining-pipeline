@@ -1,0 +1,13 @@
+.venv/
+mlflow.db
+mlartifacts/
+logs/
+data/
+airflow/
+models/
+__pycache__/
+*.pyc
+.env
+*.bak
+catboost_info/
+logs.log

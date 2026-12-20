@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+mlflow
+flask
+python-dotenv
+scipy
+pycaret
